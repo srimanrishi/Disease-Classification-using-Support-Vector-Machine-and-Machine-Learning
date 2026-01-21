@@ -1,0 +1,1 @@
+# Disease-Classification-using-Support-Vector-Machine-and-Machine-Learning
